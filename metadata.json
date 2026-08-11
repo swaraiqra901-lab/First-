@@ -1,0 +1,6 @@
+{
+  "name": "First Nails - Ukiah Salon",
+  "description": "Premium, professional nail salon website for First Nails in Ukiah, California.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
